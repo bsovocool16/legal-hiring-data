@@ -9,7 +9,7 @@ Data and code behind ["Do law school rankings matter?"](https://bsovocool16.gith
   - `make_figures.py`: redraws every chart into `rankings-post/figures/` and prints the numbers the post quotes. Run from the repo root: `python rankings-post/make_figures.py` (needs pandas, numpy, matplotlib).
 - `pipeline/` — how those tables were built.
   - `scripts/`: build and analysis scripts. The `build_*` scripts read the ABA compilation files from a folder of cloned source repositories (first argument, default `/tmp/ext`).
-  - `data/`: school-level panels and intermediate outputs (admissions, employment outcomes, cost, NLJ pre-2010 estimates, LSAC percentile tables). `og_admissions_pre2011_README.md` and `lsac_percentiles_README.md` document the two hand-assembled sources.
+  - `data/`: school-level panels and intermediate outputs (admissions, employment outcomes, cost, per-school lifetime value of the JD from `roi.py`, NLJ pre-2010 estimates, LSAC percentile tables). `og_admissions_pre2011_README.md` and `lsac_percentiles_README.md` document the two hand-assembled sources.
 
 ## Sources
 

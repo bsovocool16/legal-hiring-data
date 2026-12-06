@@ -395,3 +395,38 @@ ax.legend(fontsize=8, frameon=False, loc="upper right")
 ax.set_title("The top got pricier; everyone else got cheaper")
 save(fig, "biglaw-cost.png")
 print(json.dumps({"squeeze": SQ, "cost_2011_real": [round(v) for v in v11], "cost_2024": [round(v) for v in v24]}))
+
+# ---- 12. lifetime value of the degree, school by school ---------------------
+# From the per-school ROI model in pipeline/ (see roi notes in the post): present value at
+# the start of 1L, after tax, 2024 dollars, net of average grant, federal loans with IDR.
+import random
+ro = rows("roi_by_school.csv")
+GO = ["Top 6", "7-14", "15-30", "31-50", "51-100", "Unranked"]
+LAB = {"TEXAS AT AUSTIN, UNIVERSITY OF": "Texas", "HOUSTON, UNIVERSITY OF": "Houston",
+       "TEXAS TECH UNIVERSITY": "Texas Tech", "SOUTH TEXAS COLLEGE OF LAW HOUSTON": "South Texas"}
+random.seed(3)
+fig, ax = plt.subplots(figsize=(7, 3.8))
+meds = []
+for i, g_ in enumerate(GO):
+    vs = sorted(f(r["roi_net_fed"]) / 1e6 for r in ro if r["group"] == g_)
+    xs = [i + random.uniform(-0.22, 0.22) for _ in vs]
+    ax.scatter(xs, vs, s=12, color="C0", alpha=0.45, linewidths=0)
+    m = vs[len(vs) // 2] if len(vs) % 2 else (vs[len(vs) // 2 - 1] + vs[len(vs) // 2]) / 2
+    meds.append(m)
+    ax.plot([i - 0.3, i + 0.3], [m, m], color="black", lw=1.5)
+    ax.text(i + 0.32, m, f"${m:.2f}M", va="center", fontsize=7.5)
+for r in ro:
+    if r["school"] in LAB:
+        i = GO.index(r["group"]); v = f(r["roi_net_fed"]) / 1e6
+        ax.scatter([i], [v], s=22, color="C3", zorder=3)
+        right = r["group"] == "Unranked"
+        dy = {"South Texas": 14, "Texas Tech": 3}.get(LAB[r["school"]], 0)
+        ax.annotate(LAB[r["school"]], (i, v), xytext=(22 if right else -8, dy), ha="left" if right else "right", textcoords="offset points", va="center", fontsize=7.5, color="C3")
+ax.axhline(0, color="gray", lw=0.6)
+ax.set_xticks(range(len(GO))); ax.set_xticklabels(["top 6", "7-14", "15-30", "31-50", "51-100", "unranked"])
+ax.set_xlim(-0.6, len(GO) - 0.2)
+ax.set_ylabel("lifetime value of the JD, $ millions")
+ax.set_title("What the degree is worth, school by school")
+save(fig, "biglaw-roi.png")
+print(json.dumps({"roi_median_by_group_M": [round(m, 3) for m in meds],
+                  "texas": {LAB[r["school"]]: round(f(r["roi_net_fed"]) / 1e3) for r in ro if r["school"] in LAB}}))
