@@ -1,0 +1,7 @@
+window,metro_measure,n,coef,se,p,regional_coef,regional_p,r2
+Recovery 2011-12 to 2017-19,legal jobs,71,-0.76,0.66,0.249,-0.12,0.197,0.05
+Recovery 2011-12 to 2017-19,legal payroll,71,-0.23,0.77,0.766,-0.14,0.153,0.04
+Boom 2017-19 to 2022-24,legal jobs,83,1.99,0.68,0.003,0.08,0.295,0.14
+Boom 2017-19 to 2022-24,legal payroll,83,1.48,0.58,0.011,0.08,0.301,0.12
+Trough to boom 2011-12 to 2022-24,legal jobs,73,0.23,0.35,0.507,-0.01,0.907,0.02
+Trough to boom 2011-12 to 2022-24,legal payroll,73,-0.01,0.32,0.97,-0.0,0.993,0.02

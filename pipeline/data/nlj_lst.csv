@@ -1,0 +1,151 @@
+class_year,school,nlj250_hires,total_grads,pct_nlj250
+2010,University of Chicago Law School,115,195,58.97
+2010,Cornell Law School,112,192,58.33
+2010,Columbia Law School,239,433,55.2
+2010,University of Pennsylvania Law School,145,272,53.31
+2010,Harvard Law School,287,577,49.74
+2010,University of Virginia School of Law,175,374,46.79
+2010,"University of California, Berkeley School of Law",135,296,45.61
+2010,Northwestern University School of Law,126,284,44.37
+2010,New York University School of Law,209,483,43.27
+2010,University of Michigan Law School,158,372,42.47
+2010,Stanford Law School,72,173,41.62
+2010,Duke Law School,81,213,38.03
+2010,Georgetown University Law Center,242,644,37.58
+2010,University of California at Los Angeles School of Law,123,350,35.14
+2010,Yale Law School,67,198,33.84
+2010,Boston College Law School,89,265,33.58
+2010,Boston University School of Law,81,270,30
+2010,Vanderbilt University Law School,62,208,29.81
+2010,University of Southern California Gould School of Law,56,195,28.72
+2010,University of Texas School of Law,101,379,26.65
+2010,Fordham University School of Law,123,479,25.68
+2010,George Washington University Law School,127,513,24.76
+2010,University of Notre Dame Law School,41,172,23.84
+2010,Emory University School of Law,54,255,21.18
+2010,Washington University in St. Louis School of Law,51,269,18.96
+2010,University of Illinois College of Law,35,195,17.95
+2010,Southern Methodist University Dedman School of Law,42,259,16.22
+2010,College of William and Mary Marshall-Wythe School of Law,33,214,15.42
+2010,"University of California, Davis School of Law",30,195,15.38
+2010,Wake Forest University School of Law,25,166,15.06
+2010,Howard University School of Law,20,133,15.04
+2010,Georgia State University College of Law,22,162,13.58
+2010,Seton Hall University School of Law,41,320,12.81
+2010,Yeshiva University Benjamin N. Cardozo School of Law,48,381,12.6
+2010,University of California Hastings College of the Law,52,419,12.41
+2010,University of Wisconsin Law School,31,252,12.3
+2010,University of Iowa College of Law,24,197,12.18
+2010,University of Maryland College of Law,29,242,11.98
+2010,University of Minnesota Law School,34,284,11.97
+2010,Villanova University School of Law,28,235,11.91
+2010,University of North Carolina School of Law,28,237,11.81
+2010,Ohio State University Michael E. Moritz College of Law,23,198,11.62
+2010,University of Houston Law Center,33,284,11.62
+2010,Tulane University Law School,29,252,11.51
+2010,University of Georgia School of Law,25,218,11.47
+2010,Temple University James E. Beasley School of Law,33,293,11.26
+2010,Brigham Young University J. Reuben Clark Law School,16,145,11.03
+2010,Loyola University Chicago School of Law,29,266,10.9
+2010,Rutgers School of Law-Newark,28,258,10.85
+2010,Washington and Lee University School of Law,13,123,10.57
+2011,University of Pennsylvania Law School,156,274,56.93
+2011,Northwestern University School of Law,149,286,52.1
+2011,Columbia Law School,235,455,51.65
+2011,Harvard Law School,285,583,48.89
+2011,Stanford Law School,87,181,48.07
+2011,"University of California, Berkeley School of Law (Boalt Hall)",140,305,45.9
+2011,University of Chicago Law School,92,203,45.32
+2011,Duke Law School,89,219,40.64
+2011,New York University School of Law,187,466,40.13
+2011,University of Virginia School of Law,150,377,39.79
+2011,Cornell Law School,72,188,38.3
+2011,University of Southern California Gould School of Law,68,207,32.85
+2011,University of Michigan Law School,119,378,31.48
+2011,Georgetown University Law Center,198,637,31.08
+2011,Yale Law School,61,205,29.76
+2011,University of California at Los Angeles School of Law,78,344,22.67
+2011,Vanderbilt University Law School,43,195,22.05
+2011,Boston College Law School,62,285,21.75
+2011,University of Texas School of Law,82,382,21.47
+2011,Fordham University School of Law,84,429,19.58
+2011,Boston University School of Law,48,269,17.84
+2011,George Washington University Law School,92,518,17.76
+2011,University of Notre Dame Law School,26,190,13.68
+2011,Washington University School of Law (St. Louis),42,315,13.33
+2011,Washington and Lee University School of Law,16,126,12.7
+2011,Emory University School of Law,28,225,12.44
+2011,Yeshiva University Benjamin N. Cardozo School of Law,45,380,11.84
+2011,University of Washington School of Law,21,182,11.54
+2011,University of Minnesota Law School,29,261,11.11
+2011,University of Illinois College of Law,21,189,11.11
+2011,Southern Methodist University Dedman School of Law,28,272,10.29
+2011,University of Houston Law Center,27,281,9.61
+2011,West Virginia University College of Law,12,126,9.52
+2011,Wake Forest University School of Law,15,158,9.49
+2011,"University of California, Davis School of Law",17,195,8.72
+2011,University of North Carolina School of Law,21,246,8.54
+2011,University of California Hastings College of the Law,35,412,8.5
+2011,University of Missouri-Columbia School of Law,12,142,8.45
+2011,Seton Hall University School of Law,24,293,8.19
+2011,Rutgers School of Law-Newark,19,248,7.66
+2011,Howard University School of Law,12,157,7.64
+2011,Villanova University School of Law,19,252,7.54
+2011,University of Maryland School of Law,20,281,7.12
+2011,University of Wisconsin Law School,18,254,7.09
+2011,Samford University Cumberland School of Law,11,157,7.01
+2011,Temple University James E. Beasley School of Law,22,319,6.9
+2011,University of Alabama School of Law,12,174,6.9
+2011,Brigham Young University J. Reuben Clark Law School,10,148,6.76
+2011,Brooklyn Law School,30,455,6.59
+2011,University of Miami School of Law,25,385,6.49
+2012,University of Pennsylvania Law School,163,270,60.37
+2012,University of Chicago Law School,119,216,55.09
+2012,Columbia Law School,245,460,53.26
+2012,New York University School of Law,253,478,52.93
+2012,Northwestern University School of Law,144,280,51.43
+2012,Harvard Law School,297,590,50.34
+2012,Duke Law School,107,221,48.42
+2012,Stanford Law School,86,182,47.25
+2012,"University of California, Berkeley School of Law",139,307,45.28
+2012,Cornell Law School,85,192,44.27
+2012,University of Virginia School of Law,151,357,42.30
+2012,University of Michigan Law School,149,388,38.40
+2012,Georgetown University Law Center,193,616,31.33
+2012,Yale Law School,68,222,30.63
+2012,University of California at Los Angeles School of Law,97,333,29.13
+2012,University of Southern California Gould School of Law,63,220,28.64
+2012,Vanderbilt University Law School,51,194,26.29
+2012,University of Texas School of Law,96,372,25.81
+2012,Fordham University School of Law,114,487,23.41
+2012,"University of California, Irvine School of Law",13,56,23.21
+2012,George Washington University Law School,122,542,22.51
+2012,Boston University School of Law,58,273,21.25
+2012,Boston College Law School,54,256,21.09
+2012,University of Illinois College of Law,40,213,18.78
+2012,Washington University in St. Louis School of Law,49,300,16.33
+2012,University of Notre Dame Law School,32,196,16.33
+2012,Southern Methodist University Dedman School of Law,44,280,15.71
+2012,Emory University School of Law,39,253,15.42
+2012,University of Houston Law Center,35,262,13.36
+2012,College of William and Mary Marshall-Wythe School of Law,27,206,13.11
+2012,Howard University School of Law,19,148,12.84
+2012,University of North Carolina School of Law,32,260,12.31
+2012,University of Arizona James E. Rogers College of Law,17,141,12.06
+2012,Washington and Lee University School of Law,15,129,11.63
+2012,University of Washington School of Law,20,181,11.05
+2012,University of Minnesota Law School,25,230,10.87
+2012,Seton Hall University School of Law,32,310,10.32
+2012,University of Kentucky College of Law,15,148,10.14
+2012,"Loyola Law School, Los Angeles",41,414,9.90
+2012,University of California Hastings College of the Law,43,443,9.71
+2012,Wake Forest University School of Law,15,155,9.68
+2012,Villanova University School of Law,24,255,9.41
+2012,University of Georgia School of Law,21,225,9.33
+2012,Indiana University Maurer School of Law–Bloomington,19,208,9.13
+2012,"University of California, Davis School of Law",17,198,8.59
+2012,Santa Clara University School of Law,26,306,8.50
+2012,University of Wisconsin Law School,24,284,8.45
+2012,Rutgers School of Law–Camden,23,274,8.39
+2012,Loyola University Chicago School of Law,23,274,8.39
+2012,University of Tennessee College of Law,12,146,8.22
